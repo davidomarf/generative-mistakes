@@ -1,6 +1,7 @@
 ---
 date: 2019-08-21
 global_seed: True
+description: Loose columns and scattered marks make a domino-like drawing.
 params:
   - DIMENSIONS:
       attrs:

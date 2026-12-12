@@ -1,6 +1,7 @@
 ---
 date: 2019-11-03
 global_seed: True
+description: Random walkers leave short paths across a grid.
 params:   
   - DIMENSIONS:
       attrs:
