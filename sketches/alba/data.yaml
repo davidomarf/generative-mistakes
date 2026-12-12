@@ -1,6 +1,7 @@
 ---
 date: 2019-10-31
 global_seed: True
+description: A noisy grid of diagonal lines changes around a large circle.
 params:
   - DIMENSIONS:
       attrs:

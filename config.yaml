@@ -3,7 +3,18 @@ author: David Omar Flores Chávez
 author_url: https://davidomar.com/
 
 description: >
-  A collection of interactive experiments in generative artwork and procedural generation.
+  Interactive sketches and images made with code.
+about: |
+  I make images with code. Each sketch starts with a small set of rules.
+
+  I write those rules, run them, and look at the image they make. Then I adjust the
+  code or its parameters and try again. Sometimes I add randomness; a seed lets me
+  return to a particular result.
+
+  A finished image is one outcome of that back and forth.
+
+  Some of those parameters become controls you can play with right here, making it
+  easy to keep experimenting with the sketch.
 
 links:
   - Instagram:

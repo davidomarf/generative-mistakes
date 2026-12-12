@@ -1,6 +1,7 @@
 ---
 date: 2019-06-14
 global_seed: True
+description: Small triangles connect points sampled from a noise field.
 params:
   - DIMENSIONS:
       attrs:

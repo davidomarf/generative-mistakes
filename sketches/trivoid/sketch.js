@@ -10,6 +10,7 @@ const BIG_CELL_SIZE = 400;
  */
 function setup() {
   createCanvas(DIMENSIONS[0], DIMENSIONS[1]).parent("artwork-container");
+  randomSeed(RANDOM_SEED);
   noiseSeed(NOISE_SEED);
   console.log("Seed: ", NOISE_SEED);
 

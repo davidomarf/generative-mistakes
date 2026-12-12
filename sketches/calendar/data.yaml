@@ -1,5 +1,6 @@
 date: 2021-10-16
 global_seed: True
+description: Colored blocks map overlapping meetings across a work week.
 params:
   - DIMENSIONS:
       attrs:
